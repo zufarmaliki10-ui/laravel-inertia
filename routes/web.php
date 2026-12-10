@@ -8,10 +8,12 @@ Route::get('/', function () {
 });
 
 Route::get('/users', function () {
-    $user = 'Ben';
+    $user = [
+        'name' => 'Ben',
+        'Age' => 20
+    ];
     // return Inertia::render('User/All');
     return inertia('User/All', [
-        // data dioper ke halaman view dengan props
         'user' => $user
     ]);
 });
